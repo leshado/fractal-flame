@@ -1,0 +1,44 @@
+{
+  "width": 2048,
+  "height": 2048,
+  "iteration_count": 500000000,
+  "threads": 4,
+  "symmetry_level": 1,
+  "progress_period": 1,
+  "log_format": "console",
+  "seed": 42.1,
+  "output_path": "sierpinski_triangle.png",
+  "background": "black",
+  "functions": [
+    {
+      "name": "linear",
+      "weight": 1.0
+    }
+  ],
+  "affine_params": [
+    {
+      "a": 0.5,
+      "b": 0.0,
+      "c": -0.5,
+      "d": 0.0,
+      "e": 0.5,
+      "f": -0.433
+    },
+    {
+      "a": 0.5,
+      "b": 0.0,
+      "c": 0.5,
+      "d": 0.0,
+      "e": 0.5,
+      "f": -0.433
+    },
+    {
+      "a": 0.5,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.5,
+      "f": 0.433
+    }
+  ]
+}

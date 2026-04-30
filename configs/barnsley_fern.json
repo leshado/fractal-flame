@@ -1,0 +1,52 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "iteration_count": 500000000,
+  "threads": 4,
+  "symmetry_level": 1,
+  "progress_period": 1,
+  "log_format": "console",
+  "seed": 42,
+  "output_path": "barnsley_fern.png",
+  "background": "black",
+  "functions": [
+    {
+      "name": "linear",
+      "weight": 1.0
+    }
+  ],
+  "affine_params": [
+    {
+      "a": 0.0,
+      "b": 0.0,
+      "c": 0.0,
+      "d": 0.0,
+      "e": 0.16,
+      "f": 0.0
+    },
+    {
+      "a": 0.85,
+      "b": 0.04,
+      "c": 0.0,
+      "d": -0.04,
+      "e": 0.85,
+      "f": 1.6
+    },
+    {
+      "a": 0.20,
+      "b": -0.26,
+      "c": 0.0,
+      "d": 0.23,
+      "e": 0.22,
+      "f": 1.6
+    },
+    {
+      "a": -0.15,
+      "b": 0.28,
+      "c": 0.0,
+      "d": 0.26,
+      "e": 0.24,
+      "f": 0.44
+    }
+  ]
+}
